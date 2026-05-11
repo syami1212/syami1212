@@ -6,12 +6,21 @@
 ---
 
 ### 💼 Experience
-- **Software Engineering & Business Development Intern @ KIDCompany**  
+- **AI Engineering & Business Development Intern @ KIDCompany**  
   → Built a Python/SQL “LLM-as-a-judge” AI system for AI content review  
   → Designed AI video generation workflows & landing pages  
-  → Developed marketing materials and an influencer pitch deck  
+  → Developed marketing materials and an influencer pitch deck
 
-- **Intern @ Augment Me**  
+- **GenAI Research @ Tech4Good**
+  → Constructed and refined LLM workflows, including data preprocessing and output analysis
+  → Building AI agents that leverage tool use and chaining for complex task automation
+  → Contributing to Tech4Good initiatives applying generative AI to practical use cases
+
+- **Computer Science Tutor @ Baskin Engineering**
+  → Delivered individual and group tutoring for CSE 20 (Python), CSE 30 (Python abstractions), and CSE 12 (computer assembly)
+  → Assisted students with debugging, algorithmic thinking, and understanding memory, data representation, and low-level execution
+
+- **GenAI Intern @ Augment Me**  
   → Contributed to product development and startup growth through customer acquisition  
 
 - **UI/UX Designer, HCI Club @ UCSC**  
