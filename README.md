@@ -11,13 +11,13 @@
   → Designed AI video generation workflows & landing pages  
   → Developed marketing materials and an influencer pitch deck
 
-- **GenAI Research @ Tech4Good**
-  → Constructed and refined LLM workflows, including data preprocessing and output analysis
-  → Building AI agents that leverage tool use and chaining for complex task automation
-  → Contributing to Tech4Good initiatives applying generative AI to practical use cases
+- **GenAI Research @ Tech4Good**  
+  → Constructed and refined LLM workflows, including data preprocessing and output analysis  
+  → Building AI agents that leverage tool use and chaining for complex task automation  
+  → Contributing to Tech4Good initiatives applying generative AI to practical use cases  
 
-- **Computer Science Tutor @ Baskin Engineering**
-  → Delivered individual and group tutoring for CSE 20 (Python), CSE 30 (Python abstractions), and CSE 12 (computer assembly)
+- **Computer Science Tutor @ Baskin Engineering**  
+  → Delivered individual and group tutoring for CSE 20 (Python), CSE 30 (Python abstractions), and CSE 12 (computer assembly)  
   → Assisted students with debugging, algorithmic thinking, and understanding memory, data representation, and low-level execution
 
 - **GenAI Intern @ Augment Me**  
